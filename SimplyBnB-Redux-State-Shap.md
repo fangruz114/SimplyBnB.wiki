@@ -5,7 +5,12 @@ store = {
         spotId: {
             spotData,
         }
-    }
+    },
+    reviews: {
+        reviewId: {
+            reviewData,
+        }
+    },
 
     bookings: {
         bookingId: {
